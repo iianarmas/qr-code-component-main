@@ -1,0 +1,96 @@
+:root {
+    --ornament-color: hsla(217, 81%, 83%, 0.178);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: hsl(212, 45%, 89%);
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 1rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 320px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+}
+
+.qr-image {
+    width: 90%;
+    max-width: 288px;
+    aspect-ratio: 1 / 1;
+    background-color: hsl(216, 100%, 61%);
+    border-radius: 10px;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.qr-image-code img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.text-container {
+    width: 90%;
+    max-width: 256px;
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+h2, p {
+    text-align: center;
+}
+
+h2 {
+    color: hsl(218, 44%, 22%);
+    font-size: clamp(1.1rem, 4vw, 1.3rem); 
+}
+
+p {
+    color: hsl(216, 15%, 48%);
+    font-size: clamp(0.85rem, 3vw, 0.9rem);
+}
+
+@media (max-width: 375px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    .container {
+        gap: 1rem;
+    }
+}
+
+@media (min-width: 7688px) {
+    .container {
+        padding: 1rem;
+    }
+}
